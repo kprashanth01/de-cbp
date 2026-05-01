@@ -1,0 +1,38 @@
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Logs and runtime artifacts
+*.log
+*.pid
+
+# Editor/OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node artifacts
+node_modules/
+
+# Local env/config secrets
+.env
+.env.*
+
+# Generated previews/renders
+deck_previews/
+script_docx_render/
+
+# Office temp lock files
+~$*.pptx
+~$*.docx
